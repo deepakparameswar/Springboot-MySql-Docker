@@ -21,3 +21,25 @@
      "lastName": "k",
      "email": "deepak@gmail.com"
      }
+     
+
+## Run with docker-compose file
+### Note: If we are running with docker-compose then we can ignore the above CMDs, why because docker-compose will do all the above works like:
+#### 1. mysql image pull, create the image with the above properties like MYSQL_ROOT_PASSWORD and all
+#### 2. Also make sure to remove all the images we created from above listed CMDs before running the docker-compose file
+
+### CMDs to run the docker-compose file
+
+1. To pull and start all the images in the docker-compose file run this cmd
+   - > docker compose up
+2. To check the running container run the bellow cmd
+   - > docker ps
+3. To see the live logs
+    - > docker logs -f <Container ID>
+4. Start test application from postman client
+    - > Ex(Method: POST): URL: localhost:8080/api/users
+    - > body: {
+      "firstName": "deepak",
+      "lastName": "k",
+      "email": "deepak@gmail.com"
+      }

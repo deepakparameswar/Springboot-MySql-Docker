@@ -12,6 +12,7 @@ services:
 
   springboot-restful-webservices:
     container_name: springboot-restful-webservices
+#    In the blow 'build' block what we are specifying that locate the Dockerfile in the project current dir(that is what dot(.) meant by) to build the docker image
     build:
       context: ./
       dockerfile: Dockerfile
